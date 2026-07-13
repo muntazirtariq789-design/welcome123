@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PUMA | Sports Shoes</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#000;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#FFD700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 60px;
+    background:linear-gradient(to right,#000,#444);
+    color:white;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    margin-bottom:30px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    background:#FFD700;
+    color:black;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.hero img{
+    width:450px;
+    max-width:100%;
+}
+
+.products{
+    padding:70px 60px;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.price{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+}
+
+button{
+    margin:20px;
+    padding:12px 30px;
+    border:none;
+    background:black;
+    color:white;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.features{
+    background:#111;
+    color:white;
+    padding:60px;
+    text-align:center;
+}
+
+.features h2{
+    margin-bottom:30px;
+}
+
+.feature-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:#222;
+    padding:30px;
+    border-radius:10px;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+.hero{
+text-align:center;
+justify-content:center;
+}
+
+.hero img{
+margin-top:30px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">PUMA</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Men</a>
+<a href="#">Women</a>
+<a href="#">Shoes</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Forever Faster</h1>
+
+<p>
+Discover premium sports shoes designed for comfort,
+performance, and style.
+</p>
+
+<a href="https://in.puma.com/in/en" class="btn">Shop Now</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700" alt="Sports Shoe">
+
+</section>
+
+<section class="products">
+
+<h2>Featured Collection</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">
+<h3>Running Shoes</h3>
+<p class="price">₹4,999</p>
+<a href="https://in.puma.com/in/en" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600">
+<h3>Casual Sneakers</h3>
+<p class="price">₹5,499</p>
+<a href="https://in.puma.com/in/en" class="btn">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600">
+<h3>Training Shoes</h3>
+<p class="price">₹6,299</p>
+<a href="https://in.puma.com/in/en" class="btn">Buy Now</a
+</div>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<h2>Why Choose Us?</h2>
+
+<div class="feature-box">
+
+<div class="feature">
+<h3>🏃 Lightweight</h3>
+<p>Designed for speed and comfort.</p>
+</div>
+
+<div class="feature">
+<h3>💯 Premium Quality</h3>
+<p>Durable materials with modern design.</p>
+</div>
+
+<div class="feature">
+<h3>🚚 Free Shipping</h3>
+<p>Fast delivery on selected orders.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Demo Sports Website. This is an unofficial sample created for learning purposes.</p>
+
+</footer>
+
+</body>
+</html>
